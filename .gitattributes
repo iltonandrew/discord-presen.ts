@@ -1,0 +1,10 @@
+# Normalize line endings
+* text=auto
+
+# Windows shell scripts
+*.ps1 text eol=crlf
+
+# Keep LF for sh files
+*.sh text eol=lf
+
+
